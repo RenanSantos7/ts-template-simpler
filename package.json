@@ -8,11 +8,12 @@
 	"scripts": {
 		"dev": "tsx ./src/main.ts",
 		"start": "node ./build/main.js",
-		"build": "rm -rf ./build && tsc --project ./tsconfig.json && tsc-alias",
+		"ts:check": "tsc --noEmit",
+		"build": "rm -rf ./build && tsc && tsc-alias",
 		"lint": "eslint . --cache",
 		"lint:fix": "eslint . --fix --cache",
 		"format": "prettier . --write",
-		"format:check": "prettier . --check"
+		"format:check": "prettier . --check" 
 	},
 	"dependencies": {
 		"change-case": "^5.4.4",
